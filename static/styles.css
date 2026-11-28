@@ -351,4 +351,8 @@ a:active {
         min-height: 90%;
         width: unset;
     }
+
+    h1 {
+        inline-size: min-content;
+    }
 }
