@@ -9,7 +9,7 @@
 
     --title-text-color:         #1f1e1ee0;
     --tile-cover-text-color:    #1e1e1ec0;
-    --tile-content-text-color:  #1a1a1ad9;
+    --tile-content-text-color:  #1a1a1ad0;
 
     --link-color:               #4684B4;
     --link-color-hover:         #bbe0f8;
@@ -38,7 +38,7 @@ body {
     width: 100%;
     margin: 0;
     padding: 0;
-    font-family: "Lexend", sans-serif;
+    font-family: "Onest", sans-serif;
     font-optical-sizing: auto;
     display: flex;
     flex-direction: column;
@@ -71,6 +71,7 @@ ul {
 
 li + li {
     margin-top: 0.2rem;
+    line-height: 1.4em;
 }
 
 a:link, a:visited {
